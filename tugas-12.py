@@ -1,0 +1,20 @@
+# Tugas nomor 12 - Segitiga bintang rata kiri (berkurang)
+
+def baca_ukuran():
+    """Membaca ukuran pola berupa integer positif."""
+    while True:
+        try:
+            n = int(input("Masukkan ukuran pola (integer > 0): "))
+            if n > 0:
+                return n
+            print("Ukuran harus lebih besar dari 0.")
+        except ValueError:
+            print("Input harus berupa bilangan bulat.")
+
+
+n = baca_ukuran()
+
+for baris in range(n):
+    for kolom in range(n - baris):
+        print("*", end="")
+    print()
