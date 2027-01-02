@@ -11,17 +11,14 @@ def baca_ukuran():
         except ValueError:
             print("Input harus berupa bilangan bulat.")
 
-
 n = baca_ukuran()
 lebar = 2 * n - 1
 
 for baris in range(2 * n - 1):
     if baris == 0 or baris == 2 * n - 2:
-        # Baris paling atas dan bawah penuh.
         for kolom in range(lebar):
             print("*", end="")
     else:
-        # Dua kelompok bintang di sisi kiri dan kanan.
         tingkat = min(baris, 2 * n - 2 - baris)
         jumlah_sisi = n - tingkat
         for kolom in range(lebar):

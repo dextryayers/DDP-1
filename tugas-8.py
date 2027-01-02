@@ -2,7 +2,6 @@
 # Angka mengikuti urutan modulo 10 di sepanjang sisi persegi.
 
 def baca_ukuran():
-    """Membaca ukuran pola berupa integer positif."""
     while True:
         try:
             n = int(input("Masukkan ukuran pola (integer > 0): "))
@@ -11,7 +10,6 @@ def baca_ukuran():
             print("Ukuran harus lebih besar dari 0.")
         except ValueError:
             print("Input harus berupa bilangan bulat.")
-
 
 n = baca_ukuran()
 

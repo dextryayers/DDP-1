@@ -11,11 +11,9 @@ def baca_ukuran():
         except ValueError:
             print("Input harus berupa bilangan bulat.")
 
-
 n = baca_ukuran()
 lebar = 2 * n - 1
 
-# Tinggi total adalah 2*n-1: membesar lalu mengecil.
 for baris in range(2 * n - 1):
     if baris < n:
         tingkat = baris

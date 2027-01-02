@@ -19,7 +19,6 @@ for baris in range(n):
         for kolom in range(n):
             print("*", end="")
     else:
-        # Isi mengikuti contoh PDF: bintang dan spasi secara bergantian.
         for kolom in range(n - 1):
             if kolom % 2 == 0:
                 print("*", end="")

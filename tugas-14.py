@@ -11,8 +11,6 @@ def baca_ukuran():
         except ValueError:
             print("Input harus berupa bilangan bulat.")
 
-
-# Pola nomor 14 pada PDF sama dengan pola nomor 11.
 n = baca_ukuran()
 
 for baris in range(n):

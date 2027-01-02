@@ -12,7 +12,6 @@ def baca_ukuran():
         except ValueError:
             print("Input harus berupa bilangan bulat.")
 
-
 n = baca_ukuran()
 
 for baris in range(n):
